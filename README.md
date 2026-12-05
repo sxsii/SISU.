@@ -24,17 +24,17 @@ SISU watches CPU, memory, process activity, and hardware sensors in real time, t
 - **Installers:** NSIS and MSI builds
 
 ## Results
-
-Measured on a single test machine (Windows):
-
-| Metric | Result |
-| --- | --- |
-| Latency reduction | 42.6% |
-| CPU allocation improvement | 90.7% |
-| SISU CPU overhead | 0.4% |
-| SISU RAM footprint | 18 MB |
-
-Backed by 28 unit tests.
+ 
+Benchmarked on a single machine (Ubuntu 22.04 LTS, Intel Core i7-7600U, 16 GB RAM) with all four physical cores saturated by `stress-ng` and Gedit as the foreground app. Five runs per condition, engine off vs. on:
+ 
+| Metric | Engine off | Engine on | Change |
+| --- | --- | --- | --- |
+| Foreground response latency | 153.4 ms | 88.0 ms | 42.6% lower |
+| CPU time allocated to foreground app | 36.6 ms/s | 69.8 ms/s | 90.7% higher |
+ 
+SISU's own overhead during the runs averaged 0.4% CPU and 18 MB RAM.
+ 
+Backed by 28 unit tests, which passed on both Linux and Windows.
 
 ## Tech stack
 
