@@ -79,12 +79,13 @@ SISU/
 ```
 
 ## Limitations
-
-- Developed and tested primarily on Windows, on a single hardware configuration
-- macOS and Linux builds are not yet validated
-
+ 
+- Benchmarks were run on a single hardware configuration, so results may differ on other CPUs and kernels
+- Benchmark covered a 5-minute synthetic CPU load, not long-running sessions
+- macOS is not yet supported
+ 
 ## Roadmap
-
+ 
 - Multi-platform distribution (macOS via GitHub Actions CI)
 - Testing across a wider range of hardware
 - Generally way more awesomeness packed in the little application (do you really want to put this in an official-esque description)
