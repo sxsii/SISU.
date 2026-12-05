@@ -8,7 +8,7 @@ Built as my BSc Computing final year project at Covenant University: *"Developme
 
 ## What it does
 
-SISU watches CPU, memory, process activity, and hardware sensors in real time, then adjusts process priorities using a dual-strategy prioritisation engine so the apps you choose about stay responsive.
+SISU watches CPU, memory, process activity, and hardware sensors in real time, then adjusts process priorities using a dual-strategy prioritisation engine so the apps you choose stay responsive.
 
 ## Features
 
