@@ -87,6 +87,7 @@ SISU/
 
 - Multi-platform distribution (macOS via GitHub Actions CI)
 - Testing across a wider range of hardware
+- Generally way more awesomeness packed in the little application (do you really want to put this in an official-esque description)
 
 ## Author
 
