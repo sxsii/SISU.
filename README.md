@@ -91,8 +91,7 @@ SISU/
 
 ## Author
 
-**Pentho Segla**, BSc Computing, Covenant University
-Supervisor: Dr. Olamma U. Iheanatu
+**Pentho Segla**, BSc Computing, Covenant University<br>Supervisor: Dr. Olamma U. Iheanatu
 
 ## License
 
